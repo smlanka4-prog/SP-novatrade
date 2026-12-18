@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<h1>ක්‍රියාකාරකම් ඉතිහාසය</h1><section class="panel"><table><tr><th>වේලාව</th><th>පරිශීලකයා</th><th>ක්‍රියාව</th></tr>{% for x in logs %}<tr><td>{{x.at.strftime('%Y-%m-%d %H:%M')}}</td><td>{{x.username}}</td><td>{{x.action}}</td></tr>{% endfor %}</table></section>{% endblock %}
